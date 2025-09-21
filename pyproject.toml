@@ -1,0 +1,22 @@
+[project]
+name = "musictomidi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "librosa>=0.11.0",
+    "matplotlib>=3.10.6",
+    "midiutil>=1.2.1",
+    "mido>=1.3.3",
+    "music21>=9.7.1",
+    "numpy>=2.3.3",
+    "opencv-python>=4.11.0.86",
+    "pillow>=11.3.0",
+    "pretty-midi>=0.2.10",
+    "pygame>=2.6.1",
+    "scikit-image>=0.25.2",
+    "scipy>=1.16.2",
+    "setuptools>=80.9.0",
+    "soundfile>=0.13.1",
+]
